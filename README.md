@@ -1,0 +1,58 @@
+# PlayPatch Kids
+
+A small, kid-safe browser games site for ages 5–9. Pure HTML, CSS and JavaScript – no build step, no frameworks, no dependencies.
+
+## Pages
+
+| File | What it is |
+| --- | --- |
+| `index.html` | Home page with the four game cards |
+| `memory.html` + `js/memory.js` | Animal Memory Match |
+| `coloring.html` + `js/coloring.js` | Color & Draw Studio |
+| `math.html` + `js/math.js` | Quick Math Rocket |
+| `spelling.html` + `js/spelling.js` | Word & Spelling Pop |
+| `about.html` | About the site |
+| `parents.html` | Parents' guide |
+| `privacy.html` | Privacy policy |
+| `css/style.css` | All shared styles |
+
+## Preview it locally
+
+Open `index.html` directly in a browser, or run a tiny server from this folder:
+
+```sh
+python3 -m http.server 8000
+```
+
+Then visit http://localhost:8000
+
+## Put it online (free)
+
+1. Create a free account at https://netlify.com (or Cloudflare Pages / Vercel – any static host works).
+2. Drag this whole folder onto Netlify's "Deploy" area (Netlify Drop: https://app.netlify.com/drop).
+3. You get a public link like `https://playpatch.netlify.app` immediately.
+4. When you buy a domain (e.g. `playpatchkids.com`), add it under Domain settings in Netlify and follow their DNS instructions.
+
+## Before you publish
+
+- [ ] Replace the placeholder contact email `hello@playpatchkids.com` (in `about.html`, `parents.html`, `privacy.html` and this README) with an address you actually own.
+- [ ] Pick your real site name and update the brand in the header/footer of every page (search for "PlayPatch").
+- [ ] Update the copyright year in the footer if needed.
+- [ ] Read the privacy policy and make sure it still matches what the site really does.
+
+## Adding ads later (kid-safe)
+
+1. Get real traffic and original content first – ad networks reject thin or copied sites.
+2. Apply to Google AdSense (or a child-focused network such as Playwire or SuperAwesome).
+3. On a children's site you must serve **child-directed / non-personalized ads**. In AdSense that means:
+   - Tag the site as child-directed (AdSense "Manage sites" settings).
+   - Do not enable personalized ads, remarketing or interest-based categories.
+   - Keep ad slots away from game buttons so kids don't click by accident.
+4. Add the ad script to the page `<head>` and paste ad units into the layout – keep at most 1–2 per page.
+5. Update `privacy.html` to name the ad provider before ads go live.
+
+## Notes
+
+- All games are original and made from scratch with emoji and SVG – no copyrighted assets.
+- The only external request is the Google Fonts stylesheet. To be fully offline, download the Fredoka font and self-host it, then remove the `@import` line at the top of `css/style.css`.
+- The site stores nothing on the user's device and has no accounts.

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Color &amp; Draw Studio – PlayPatch Kids</title>
+  <meta name="description" content="Pick a picture, choose colors and paint a flower, fish or rocket in this free coloring game for kids.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎮</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <span class="logo" aria-hidden="true">🎮</span>
+      <span>PlayPatch <span class="brand-kids">Kids</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="index.html">Games</a>
+      <a href="about.html">About</a>
+      <a href="parents.html">Parents</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </header>
+
+  <main id="main" class="game-shell">
+    <div class="game-head">
+      <p class="eyebrow">Creativity game</p>
+      <h1>Color &amp; Draw Studio</h1>
+      <p class="lede">Pick a picture, tap a color, then tap any part of the drawing to paint it.</p>
+    </div>
+
+    <section class="game-panel">
+      <div class="picture-picker" id="picture-picker">
+        <button class="chip active" type="button" data-picture="flower">🌸 Flower</button>
+        <button class="chip" type="button" data-picture="fish">🐟 Fish</button>
+        <button class="chip" type="button" data-picture="rocket">🚀 Rocket</button>
+      </div>
+
+      <div id="coloring-stage"></div>
+
+      <div class="palette" id="palette" aria-label="Pick a color"></div>
+
+      <div class="color-actions">
+        <button class="btn ghost small" id="reset" type="button">↺ Clear picture</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>© 2026 PlayPatch Kids · Made for curious kids ages 5–9.</p>
+      <nav aria-label="Footer">
+        <a href="about.html">About</a> ·
+        <a href="parents.html">Parents' Guide</a> ·
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/coloring.js"></script>
+</body>
+</html>
