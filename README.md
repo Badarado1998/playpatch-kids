@@ -26,12 +26,14 @@ python3 -m http.server 8000
 
 Then visit http://localhost:8000
 
-## Put it online (free)
+## It's online
 
-1. Create a free account at https://netlify.com (or Cloudflare Pages / Vercel – any static host works).
-2. Drag this whole folder onto Netlify's "Deploy" area (Netlify Drop: https://app.netlify.com/drop).
-3. You get a public link like `https://playpatch.netlify.app` immediately.
-4. When you buy a domain (e.g. `playpatchkids.com`), add it under Domain settings in Netlify and follow their DNS instructions.
+The site is deployed with GitHub Pages from the `Badarado1998/playpatch-kids` repo:
+
+- Live: https://badarado1998.github.io/playpatch-kids/
+- Every push to `main` updates the live site in a minute or two.
+
+When you buy a domain (e.g. `playpatchkids.com`), add it under Settings → Pages → Custom domain in the GitHub repo and follow the DNS instructions. If the address changes, update the `canonical` links, the `og:url` tags, `robots.txt` and `sitemap.xml` to the new URL.
 
 ## Before you publish
 

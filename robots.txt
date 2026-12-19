@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://badarado1998.github.io/playpatch-kids/sitemap.xml
