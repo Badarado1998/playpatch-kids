@@ -56,5 +56,6 @@ When you buy a domain (e.g. `playpatchkids.com`), add it under Settings → Page
 ## Notes
 
 - All games are original and made from scratch with emoji and SVG – no copyrighted assets.
-- The only external request is the Google Fonts stylesheet. To be fully offline, download the Fredoka font and self-host it, then remove the `@import` line at the top of `css/style.css`.
+- The Fredoka font is self-hosted in `css/fonts/`, so the site makes no third-party requests.
+- `og-image.png` is the social preview picture and `apple-touch-icon.png` the home-screen icon; regenerate them if you rename the site.
 - The site stores nothing on the user's device and has no accounts.
